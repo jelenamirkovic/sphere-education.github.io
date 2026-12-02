@@ -79,7 +79,7 @@ After successfully completing this lab, you should be able to:
 <h3>Border Gateway Protocol</h3>
 
 <p>
-BGP is the de-factor inter-domain routing protocol of the Internet. The first version of the protocol was introduced in 1989 (RFC 1105) as a replacement to Exterior Gateway Protocol (EGP), and has since gone through several revisions. The current version-4 of the protocol (last updated in 2006) is described <a href="http://www.ietf.org/rfc/rfc4271">RFC 4271</a>.
+BGP is the de-facto inter-domain routing protocol of the Internet. The first version of the protocol was introduced in 1989 (RFC 1105) as a replacement to Exterior Gateway Protocol (EGP), and has since gone through several revisions. The current version-4 of the protocol (last updated in 2006) is described <a href="http://www.ietf.org/rfc/rfc4271">RFC 4271</a>.
 </p><p>
 
 BGP addresses the problem of exchanging reachability information between Autonomous Systems (AS). BGP speaking routers exchange routing information through a series of BGP <i>updates</i>. An originating BGP router announces an IP address <i>prefix</i> to its attached neighbors, which in turn propagate the information to other routers until some target router learns about the prefix and a route to reach the destinations in that prefix. BGP is a path vector protocol in which each path element is an Autonomous System Number (ASN). Before a router announces a prefix to its neighbors, it stamps its ASN into an <i>ASPATH</i> field of the update message. This way, a BGP router can detect and prevent routing loops (upon receiving a route update, the router will check if its ASN already exists in the ASPATH field of the route; if so, it will drop the route update). 

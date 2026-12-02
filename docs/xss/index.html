@@ -138,13 +138,7 @@ You should be familiar with the Unix command line, POSIX permissions, and basic 
 <div class="infobox">
    <p><img src="idea.png" />
       <strong>Viewing the Forum From Your Computer:</strong>
-      <p /> If you have already setup port forwarding using the <span style="font-family: monospace;">port-forward.sh</span> script from <span style="font-family: monospace;">/share</span>, you may access the forum with this command:<br>
-
-      <p /> <center><span style="font-family: monospace; font-size: 1rem;">$ ssh -L 8080:server:80 proj-xdc-user</span></center>
-
-      <p /> where proj is your project name, xdc is the name of your XDC, and user is your Merge username.<br>
-
-      <p /> If you prefer to use the <span style="font-family: monospace; font-size: 0.8rem;">mrg</span> testbed tool, you may use the following commands:<br>
+      <p /> You will need to port forward by using the <span style="font-family: monospace; font-size: 0.8rem;">mrg</span> testbed tool. After you have <a href="https://gitlab.com/mergetb/portal/cli/-/releases">installed the CLI</a>, you may use the following commands:<br>
 
       <p /> <center><span style="font-family: monospace; font-size: 1rem;">$ mrg login username</span></center>
       <p /> <center><span style="font-family: monospace; font-size: 1rem;">$ mrg xdc ssh xdc.proj -L 8080:server:80</span></center>
@@ -153,7 +147,7 @@ You should be familiar with the Unix command line, POSIX permissions, and basic 
 
       <p /> Once you have set up port forwarding with one of these methods, you can access the site using http://localhost:8080/index.php.
 
-      <p /> For more information regarding port forwarding, you may check out the <a href="https://docs.sphere-testbed.net/experimentation/port-forwarding/" target="_blank">Merge</a> documentation if you are using the <span style="font-family: monospace; font-size: 0.8rem;">mrg</span> CLI. Otherwise, you may view the documentation for <a href="https://github.com/eric56379/sphere-port-forwarding" target="_blank" style="font-family: monospace; font-size: 0.8rem;">port-forward.sh</a> instead.
+      <p /> For more information regarding port forwarding, you may check out the <a href="https://docs.sphere-testbed.net/experimentation/port-forwarding/" target="_blank">Merge</a> documentation.
    <p />
 </div>
 
